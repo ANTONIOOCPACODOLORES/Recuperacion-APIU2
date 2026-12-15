@@ -1,0 +1,15 @@
+{
+  "name": "adn-jugador-api",
+  "version": "1.0.0",
+  "description": "API del test ADN del Jugador (6 perfiles) para Vercel",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node --watch api/index.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
